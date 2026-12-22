@@ -58,7 +58,11 @@ Our trained pth on MT_Wuhan: [Download](https://github.com/LuoYang2024/ASFR-Net/
 Our trained pth on XiongAn: [Download](https://github.com/LuoYang2024/ASFR-Net/tree/main/checkpoints/XiongAn_best_model_G_8486.pth)
 
 ### 5. Acknowledgment
-This repository is built under the help of the projects  [A2Net](https://github.com/guanyuezhen/A2Net) and [RFANet](https://github.com/Youzhihui/RFANet) for academic use only.
+This repository builds on [A2Net](https://github.com/guanyuezhen/A2Net) and [RFANet](https://github.com/Youzhihui/RFANet). Please respect any academic-use restrictions on upstream materials.
+
+### License
+
+Original work in this repository is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). Third-party code, data, and other materials remain subject to their respective licenses.
 
 ### 6. Citation
 
